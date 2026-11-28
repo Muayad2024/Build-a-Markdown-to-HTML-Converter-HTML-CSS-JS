@@ -1,0 +1,97 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f4f6f8;
+  color: #333;
+  margin: 0;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: #1a1a1a;
+}
+
+.converter-container {
+  display: flex;
+  gap: 20px;
+  width: 100%;
+  max-width: 1400px;
+  justify-content: center;
+}
+
+.panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0; /* Prevents flex items from overflowing */
+}
+
+h2 {
+  font-size: 1.25rem;
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: #444;
+}
+
+textarea, pre, #preview {
+  width: 100%;
+  height: 500px;
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #fff;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  overflow-y: auto;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+textarea {
+  resize: none;
+  font-family: monospace;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+textarea:focus {
+  border-color: #007bff;
+}
+
+pre {
+  background-color: #f8f9fa;
+  font-family: monospace;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  margin: 0;
+}
+
+#preview {
+  background-color: #fff;
+}
+
+/* Basic styling for the previewed HTML elements to make them look nice */
+#preview h1 { font-size: 2em; border-bottom: 1px solid #eee; padding-bottom: 5px; }
+#preview h2 { font-size: 1.5em; border-bottom: 1px solid #eee; padding-bottom: 5px; }
+#preview h3 { font-size: 1.17em; }
+#preview blockquote {
+  border-left: 4px solid #ccc;
+  margin: 0 0 16px 0;
+  padding: 0 15px;
+  color: #666;
+}
+#preview img { max-width: 100%; height: auto; }
+
+/* Responsive design for smaller screens */
+@media (max-width: 900px) {
+  .converter-container {
+    flex-direction: column;
+  }
+}
